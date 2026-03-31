@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# YOLO weights (large files — download automatically)
+*.pt
+*.onnx
+
+# Output videos
+output.mp4
+*.avi
+
+# OS
+.DS_Store
+Thumbs.db
